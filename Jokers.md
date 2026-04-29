@@ -40,7 +40,7 @@
 |![Fat Tony](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Fat%20Tony%20(Springfield).png)|Fat Tony|Uncommon|1 in 4 chance for each played card to be destroyed and give $4|
 |![Moleman](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Hans%20Moleman%20(Springfield).png)|Hans Moleman|Uncommon|Sell this Joker to lower blind requirement by 35%|
 |![Sideshow Mel](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Sideshow%20Mel%20(Springfield).png)|Sideshow Mel|Common|X1.6 Mult, loses X0.05 Mult every reroll|
-|![Kent Brockman(https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Kent%20Brockman%20(Springfield).png)|Kent Brockman|Uncommon|Earn $1 at the end of the round, gains $1 every 15 cards discarded|
+|![Kent Brockman](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Kent%20Brockman%20(Springfield).png)|Kent Brockman|Uncommon|Earn $1 at the end of the round, gains $1 every 15 cards discarded|
 |![Frink](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Professor%20Frink%20(Springfield).png)|Professor Frink|Common|Gains +7 Chips when a Planet card is used|
 |![Wolfcastle](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Rainier%20Wolfcastle%20(Springfield).png)|Rainier Wolfcastle|Uncommon|Played Face cards give +15 Mult and are destroyed|
 |![Rod and Todd](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Rod%20and%20Todd%20(Springfield).png)|Rod and Todd|Uncommon|Gains +1 Mult per consecutive hand played while playing a Face card|
