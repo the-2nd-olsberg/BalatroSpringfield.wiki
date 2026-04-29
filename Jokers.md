@@ -24,3 +24,13 @@
 |![Dr. Hibbert](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Dr.%20Hibbert%20(Springfield).png)|Dr. Hibbert|Rare|1 in 4 chance for each played card to be given a random Seal|
 |![Milhouse](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Milhouse%20(Springfield).png)|Milhouse|Common|Played 2-7s gain +7 Chips when scored, played 8-As lose -3 chips when scored|
 |![Nelson](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Nelson%20(Springfield).png)|Nelson|Common|+5 Mult for every Debuffed card in played hand|
+|![Rev. Lovejoy](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Rev.%20Lovejoy%20(Springfield).png)|Rev. Lovejoy|Uncommon|First 3 cards in first played hand become Leatherbound|
+|![Troy McClure](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Troy%20McClure%20(Springfield).png)|Troy McClure|???|???|
+|![Chalmers](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Superintendent%20Chalmers%20(Springfield).png)|Superintendent Chalmers|Uncommon|1 in 2 chance for each played Club to give X1.5 Mult|
+|![Ralph Wiggum](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Ralph%20Wiggum%20(Springfield).png)|Ralph Wiggum|Common|All played cards give between +5 and +20 Chips|
+|![Martin](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Martin%20(Springfield).png)|Martin|Common|All played card ranks are added up and given as Chips|
+|![Spider Pig](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Spider%20Pig%20(Springfield).png)|Spider Pig|Common|Played Aces give +2 Mult and are retriggered|
+|![College Nerds](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/College%20Nerds%20(Springfield).png)|College Nerds|Common|All played card with prime ranks give +3 Mult|
+|![Lionel Hutz](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Lionel%20Hutz%20(Springfield).png)|Lionel Hutz|Rare|All played cards in first played hand are converted into Hearts (Suit changes at the end of the Ante)|
+|![Willie](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Groundskeeper%20Willie%20(Springfield).png)|Groundskeeper Willie|Common|Earn $2 when a Simpsons Trading Card is used|
+|![Frank Grimes](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Frank%Grimes%20(Springfield).png)|Frank Grimes|Uncommon|+3 Mult, Mult is exponentiated by 1.2 at the end of the round, Joker destroyed if Mult exceeds +60|
