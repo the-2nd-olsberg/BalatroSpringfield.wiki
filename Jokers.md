@@ -57,7 +57,7 @@
 |![Cletus](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Cletus%20the%20Slack%20Jawed%20Yokel%20(Springfield).png)|Cletus the Slack Jawed Yokel|Uncommon|Gains +4 Chips when a Simpsons Trading Card is sold|
 |![Chester](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Chester%20Lampwick%20(Springfield).png)|Chester Lampwick|Uncommon|If played hand contains 4 cards, enhance the first card to a Bonus card and the last card to a Mult card|
 |![Patty](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Patty%20(Springfield).png)|Patty|Common|Most common rank in played hand gives +2 Mult|
-|![Selma](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Patty%20(Springfield).png)|Patty|Common|Most common rank in played hand gives +15 Chips|
+|![Selma](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Selma%20(Springfield).png)|Selma|Common|Most common rank in played hand gives +15 Chips|
 |![Helen Lovejoy](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Helen%20Lovejoy%20(Springfield).png)|Helen Lovejoy|Common|All played cards gain +0.5 Mult when scored, Debuffs all cards with 7 rank or lower|
 |![McCallister](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Captain%20McCallister%20(Springfield).png)|Captain McCallister|Rare|X3 Mult, loses X0.25 Mult if score catches on fire|
 |![Scorpio](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Hank%20Scorpio%20(Springfield).png)|Hank Scorpio|Uncommon|$2 for every Joker on the final hand of the round|
