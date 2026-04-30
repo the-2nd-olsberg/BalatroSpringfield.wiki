@@ -20,7 +20,7 @@
 |![Grandpa](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Abe%20Simpson%20(Springfield).png)|Abe Simpson|Uncommon|Level up a random hand every 2 rounds|
 |![Mayor Quimby](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Mayor%20Quimby%20(Springfield).png)|Mayor Quimby|Uncommon|Retrigger played Queens twice|
 |![Smithers](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Smithers%20(Springfield).png)|Smithers|Uncommon|Retrigger played Kings once and Jacks twice|
-|![Chief Wiggum](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Chief%20Wiggum%20(Springfield).png)|Chief Wiggum|Uncommon|X1 Mult, debuffs played Pair, Gain X0.3 if Pair is played (Hand type changes at the end of the round)|
+|![Chief Wiggum](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Chief%20Wiggum%20(Springfield).png)|Chief Wiggum|Uncommon|X1 Mult, debuffs hand if it is a Pair, Gain X0.3 if Pair is played (Hand type changes at the end of the round)|
 |![Barney](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Barney%20(Springfield).png)|Barney|Common|Retrigger played Alcoholic Cards|
 |![Dr. Hibbert](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Dr.%20Hibbert%20(Springfield).png)|Dr. Hibbert|Rare|1 in 4 chance for each played card to be given a random Seal|
 |![Milhouse](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Milhouse%20(Springfield).png)|Milhouse|Common|Played 2-7s gain +7 Chips when scored, played 8-As lose -3 chips when scored|
@@ -51,3 +51,22 @@
 |![Michael Jackson](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Michael%20Jackson%20(Springfield).png)|Michael Jackson|Uncommon|All drawn Diamonds become Wild cards, all drawn Wild cards that aren't Diamonds stop being Wild (Suit changes at the end of the ante)|
 |![Herb](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Uncle%20Herb%20(Springfield).png)|Uncle Herb|Common|+10 Chips, gains +4 Chips and lose $4 when selecting a Blind|
 |![Otto](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Otto%20(Springfield).png)|Otto|Common|Earn $1 when a card is destroyed|
+|![Krabappel](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Mrs.%20Krabappel%20(Springfield).png)|Mrs. Krabappel|Common|Gains +3 Chips if hand contains a Pair|
+|![Hoover](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Miss%20Hoover%20(Springfield).png)|Miss Hoover|Common|Gains +7 Chips if hand contains a Three of a Kind|
+|![Agnes](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Agnes%20Skinner%20(Springfield).png)|Agnes Skinner|Uncommon|X2 Mult if hand contains a Pair, X0.7 Mult if hand does not contain a Pair (Hand type changes when a hand is played|
+|![Cletus](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Cletus&20the%20Slack%20Jawed%20Yokel%20(Springfield).png)|Cletus the Slack Jawed Yokel|Uncommon|Gains +4 Chips when a Simpsons Trading Card is sold|
+|![Chester](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Chester%20Lampwick%20(Springfield).png)|Chester Lampwick|Uncommon|If played hand contains 4 cards, enhance the first card to a Bonus card and the last card to a Mult card|
+|![Patty](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Patty%20(Springfield).png)|Patty|Common|Most common rank in played hand gives +2 Mult|
+|![Selma](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Patty%20(Springfield).png)|Patty|Common|Most common rank in played hand gives +15 Chips|
+|![Helen Lovejoy](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Helen%20Lovejoy%20(Springfield).png)|Helen Lovejoy|Common|All played cards gain +0.5 Mult when scored, Debuffs all cards with 7 rank or lower|
+|![McCallister](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Captain%20McCallister%20(Springfield).png)|Captain McCallister|Rare|X3 Mult, loses X0.25 Mult if score catches on fire|
+|![Scorpio](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Hank%20Scorpio%20(Springfield).png)|Hank Scorpio|Uncommon|$2 for every Joker on the final hand of the round|
+|![Roger Meyers Jr.](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Roger%20Meyers%20Jr.%20(Springfield).png)|Roger Meyers Jr.|Uncommon|Earn $4 at the end of the round, 1 in 3 chance to gain $1 when a card is destroyed|
+|![Poochie](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Poochie%20(Springfield).png)|Poochie|Uncommon|+21 Mult, 1 in 4 chance to go back to his home planet when starting the shop|
+|![Duff Man](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Duff%20Man%20(Springfield).png)|Duff Man|Common|Gains +3 Mult when a Duff Card is used|
+|![Disco Stu](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Disco%20Stu%20(Springfield).png)|Disco Stu|Uncommon|+10 Chips for every card in your Deck with an Edition|
+|![Snake](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Snake%20(Springfield).png)|Snake|Rare|Planet cards now level up by 2, Lose $10 when a Planet card is used|
+|![Jimbo](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Jimbo%20Jones%20(Springfield).png)|Jimbo Jones|Common|Remove enhancements from all played cards, $2 for every enhancement removed|
+|![Kearney](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Kearney%20Matthew%20Zzyzwicz%2C%20Sr.%20(Springfield).png)|Kearney Zzyzwicz, Sr.|Uncommon|X2 Mult if any cards were destroyed this Ante|
+|![Dolph](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Dolph%20Starbeam%20(Springfield).png)|Dolph Starbeam|Common|Destroy all played Wild cards, Earn $3 for evert 2 Wild cards destroyed|
+|![Herman](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Herman%20(Springfield).png)|Jimbo Jones|Uncommon|Gains +2 Chips when an enhanced card is scored (Includes Seals and Editions)|
