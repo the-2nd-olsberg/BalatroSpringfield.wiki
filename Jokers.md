@@ -47,7 +47,7 @@
 |![Rod and Todd](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Rod%20and%20Todd%20(Springfield).png)|Rod and Todd|Uncommon|Gains +1 Mult per consecutive hand played while playing a Face card|
 |![Bleeding Gums](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Bleeding%20Gums%20Murphy%20(Springfield).png)|Bleeding Gums Murphy|Uncommon|+5 Mult, gains between +1 and +4 Mult at the end of the round, 1 in 5 chance to die at the end of a boss blind|
 |![Mona](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Mona%20Simpson%20(Springfield).png)|Mona Simpson|Common|+30 Chips if hand contains a Queen and a Jack|
-|![Itchy & Scratchy](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Itchy%20%26%20Scratchy%20(Springfield).png|Itchy & Scratchy|Common|Gains +1 Mult when a card is destroyed|
+|![Itchy & Scratchy](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Itchy%20%26%20Scratchy%20(Springfield).png)|Itchy & Scratchy|Common|Gains +1 Mult when a card is destroyed|
 |![Michael Jackson](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Michael%20Jackson%20(Springfield).png)|Michael Jackson|Uncommon|All drawn Diamonds become Wild cards, all drawn Wild cards that aren't Diamonds stop being Wild (Suit changes at the end of the ante)|
 |![Herb](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Uncle%20Herb%20(Springfield).png)|Uncle Herb|Common|+10 Chips, gains +4 Chips and lose $4 when selecting a Blind|
-|![Otto](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Otto%20(Springfield).png|Otto|Common|Earn $1 when a card is destroyed|
+|![Otto](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Otto%20(Springfield).png)|Otto|Common|Earn $1 when a card is destroyed|
