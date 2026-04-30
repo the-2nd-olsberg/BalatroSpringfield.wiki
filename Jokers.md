@@ -1,3 +1,4 @@
+***This page will be updated on every mod update, not whenever I add a Joker to the repo***
 |**Image**|**Name**|**Rarity**|**Description**|
 |---|---|---|---|
 |![Homer](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Homer%20Simpson%20(Springfield).png)|Homer Simpson|Uncommon|If hand contains 5 cards, destroy the last card and gain +4 Mult|
@@ -18,7 +19,7 @@
 |![Moe](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Moe%20(Springfield).png)|Moe|Common|Earn $1 at the end of the round, gains $1 when a Duff Card is used|
 |![Grandpa](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Abe%20Simpson%20(Springfield).png)|Abe Simpson|Uncommon|Level up a random hand every 2 rounds|
 |![Mayor Quimby](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Mayor%20Quimby%20(Springfield).png)|Mayor Quimby|Uncommon|Retrigger played Queens twice|
-|![Smithers](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Mayor%20Quimby%20(Springfield).png)|Smithers|Uncommon|Retrigger played Kings once and Jacks twice|
+|![Smithers](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Smithers%20(Springfield).png)|Smithers|Uncommon|Retrigger played Kings once and Jacks twice|
 |![Chief Wiggum](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Chief%20Wiggum%20(Springfield).png)|Chief Wiggum|Uncommon|X1 Mult, debuffs played Pair, Gain X0.3 if Pair is played (Hand type changes at the end of the round)|
 |![Barney](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Barney%20(Springfield).png)|Barney|Common|Retrigger played Alcoholic Cards|
 |![Dr. Hibbert](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Dr.%20Hibbert%20(Springfield).png)|Dr. Hibbert|Rare|1 in 4 chance for each played card to be given a random Seal|
@@ -44,3 +45,9 @@
 |![Frink](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Professor%20Frink%20(Springfield).png)|Professor Frink|Common|Gains +7 Chips when a Planet card is used|
 |![Wolfcastle](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Rainier%20Wolfcastle%20(Springfield).png)|Rainier Wolfcastle|Uncommon|Played Face cards give +15 Mult and are destroyed|
 |![Rod and Todd](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Rod%20and%20Todd%20(Springfield).png)|Rod and Todd|Uncommon|Gains +1 Mult per consecutive hand played while playing a Face card|
+|![Bleeding Gums](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Bleeding%20Gums%20Murphy%20(Springfield).png)|Bleeding Gums Murphy|Uncommon|+5 Mult, gains between +1 and +4 Mult at the end of the round, 1 in 5 chance to die at the end of a boss blind|
+|![Mona](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Mona%20Simpson%20(Springfield).png)|Mona Simpson|Common|+30 Chips if hand contains a Queen and a Jack|
+|![Itchy & Scratchy](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Itchy%20%26%20Scratchy%20(Springfield).png|Itchy & Scratchy|Common|Gains +1 Mult when a card is destroyed|
+|![Michael Jackson](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Michael%20Jackson%20(Springfield).png)|Michael Jackson|Uncommon|All drawn Diamonds become Wild cards, all drawn Wild cards that aren't Diamonds stop being Wild (Suit changes at the end of the ante)|
+|![Herb](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Uncle%20Herb%20(Springfield).png)|Uncle Herb|Common|+10 Chips, gains +4 Chips and lose $4 when selecting a Blind|
+|![Otto](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Otto%20(Springfield).png|Otto|Common|Earn $1 when a card is destroyed|
