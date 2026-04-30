@@ -54,7 +54,7 @@
 |![Krabappel](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Mrs.%20Krabappel%20(Springfield).png)|Mrs. Krabappel|Common|Gains +3 Chips if hand contains a Pair|
 |![Hoover](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Miss%20Hoover%20(Springfield).png)|Miss Hoover|Common|Gains +7 Chips if hand contains a Three of a Kind|
 |![Agnes](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Agnes%20Skinner%20(Springfield).png)|Agnes Skinner|Uncommon|X2 Mult if hand contains a Pair, X0.7 Mult if hand does not contain a Pair (Hand type changes when a hand is played|
-|![Cletus](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Cletus&20the%20Slack%20Jawed%20Yokel%20(Springfield).png)|Cletus the Slack Jawed Yokel|Uncommon|Gains +4 Chips when a Simpsons Trading Card is sold|
+|![Cletus](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Cletus%20the%20Slack%20Jawed%20Yokel%20(Springfield).png)|Cletus the Slack Jawed Yokel|Uncommon|Gains +4 Chips when a Simpsons Trading Card is sold|
 |![Chester](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Chester%20Lampwick%20(Springfield).png)|Chester Lampwick|Uncommon|If played hand contains 4 cards, enhance the first card to a Bonus card and the last card to a Mult card|
 |![Patty](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Patty%20(Springfield).png)|Patty|Common|Most common rank in played hand gives +2 Mult|
 |![Selma](https://github.com/the-2nd-olsberg/BalSimpsonsSpriteArchive/blob/main/Patty%20(Springfield).png)|Patty|Common|Most common rank in played hand gives +15 Chips|
